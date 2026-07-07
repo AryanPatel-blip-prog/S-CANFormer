@@ -1,0 +1,11 @@
+project:
+  name: S-CANFormer
+  version: 1.0.0
+  seed: 42
+paths:
+  dataset_dir: datasets
+  output_dir: outputs
+  model_dir: saved_models
+  log_dir: outputs/logs
+training:
+  device: auto
